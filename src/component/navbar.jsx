@@ -25,7 +25,7 @@ function Navbar() {
         </div>
 
         {/* CTA */}
-        <a href="#" className="nav-btn sm:hidden">
+        <a href="#" className="hidden md:block nav-btn">
           Get Started
         </a>
         {/* mobile menu button */}
