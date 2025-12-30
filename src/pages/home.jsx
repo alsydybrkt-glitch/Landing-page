@@ -1,4 +1,3 @@
-import React from "react";
 import Navbar from "../component/navbar";
 import AiBenefits from "../component/aiBenefits";
 import AiTypes from "../component/aiTypes";
