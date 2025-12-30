@@ -64,7 +64,7 @@ html {
 
   /* Benefit cards */
   .benefit-card {
-    @apply bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 hover:border-primary/30 transition-all;
+    @apply bg-white/5 backdrop-blur-sm rounded-xl p-6 hover:translate-y-1.5 border border-white/10 hover:border-primary/30 transition-all;
   }
 
   .benefit-card-icon {
@@ -121,6 +121,10 @@ html {
   /* ---------- Avatars ---------- */
   .avatar {
     @apply inline-block h-10 w-10 rounded-full ring-2 ring-white object-cover;
+  }
+  /* aiBenefits */
+  .ai-benefits {
+    @apply rounded-b-lg text-white shadow-sm;
   }
 
   /* ---------- Contact Section ---------- */
