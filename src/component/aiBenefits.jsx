@@ -143,7 +143,7 @@ function AiBenefits() {
   return (
     <section
       id="benefits"
-      className="app-container py-16 bg-gradient-to-br from-dark to-gray-900 rounded-3xl text-white"
+      className="app-container py-16 bg-gradient-to-br from-dark to-gray-900 shadow-2xs rounded-md text-white"
     >
       <div className="text-center mb-12">
         <span className="section-subheader">AI Benefits</span>
